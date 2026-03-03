@@ -1,0 +1,38 @@
+INFO:     Will watch for changes in these directories: ['/home/michaeltitt/Desktop/server.py']
+INFO:     Uvicorn running on http://127.0.0.1:8000 (Press CTRL+C to quit)
+INFO:     Started reloader process [1903288] using WatchFiles
+INFO:     Started server process [1903291]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:56686 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56686 - "GET /favicon.ico HTTP/1.1" 404 Not Found
+INFO:     127.0.0.1:56688 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:56688 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43472 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43472 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43472 - "GET /docs HTTP/1.1" 200 OK
+INFO:     127.0.0.1:43472 - "GET /openapi.json HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37430 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37430 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:37430 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:33230 - "GET / HTTP/1.1" 200 OK
+WARNING:  WatchFiles detected changes in 'server.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1903291]
+INFO:     Started server process [1919903]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+WARNING:  WatchFiles detected changes in 'server.py'. Reloading...
+INFO:     Shutting down
+INFO:     Waiting for application shutdown.
+INFO:     Application shutdown complete.
+INFO:     Finished server process [1919903]
+INFO:     Started server process [1920221]
+INFO:     Waiting for application startup.
+INFO:     Application startup complete.
+INFO:     127.0.0.1:49106 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:49112 - "POST /upload/ HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46688 - "GET / HTTP/1.1" 200 OK
+INFO:     127.0.0.1:46688 - "GET /favicon.ico HTTP/1.1" 404 Not Found
